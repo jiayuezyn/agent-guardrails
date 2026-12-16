@@ -1,0 +1,13 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: shellcheck
+        run: shellcheck skills/dev-gate/scripts/*.sh tests/run.sh
+      - name: diff-gate fixture tests
+        run: sh tests/run.sh
+      - name: no company or personal data
+        run: "! grep -rniE 'ytl|frogasia|omnidot|annohub|bingka|tatabahasa|jiayue\\.tan|\\bjy\\b|/Users/' skills/ tests/ README.md"
