@@ -39,7 +39,7 @@ chmod +x .git/hooks/pre-commit
 ## Quick start (2 min)
 
 ```sh
-git clone https://github.com/Jiayue1030/agent-guardrails
+git clone https://github.com/jiayuezyn/agent-guardrails
 # Claude Code: install the whole pack
 cp -R agent-guardrails/skills/* ~/.claude/skills/
 ```
