@@ -49,6 +49,7 @@ Any other agent (Cursor, Aider, Codex, pi): paste the SKILL.md of the skill you 
 First run in a new repo: `guardrails-template` → produces `<repo>-guardrails` with the concept→owner table. Then `dev-gate` uses it for every feature.
 
 ### Try the diff gate in 30 seconds
+![diff-gate tests](docs/screenshots/diff-gate-tests.png)
 
 ```sh
 sh tests/run.sh    # builds a throwaway git repo and proves the gate catches planted
